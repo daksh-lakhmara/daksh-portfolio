@@ -1,0 +1,660 @@
+
+/* --------------------
+   Contact Page
+-------------------- */
+
+.contact-content {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #fffbea;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.contact-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.contact-note {
+  font-size: 1.1rem;
+  margin-bottom: 35px;
+}
+
+/* Contact Form Box */
+.contact-form-box {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  margin-bottom: 40px;
+  text-align: left;
+}
+
+.contact-form-box h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 1.7rem;
+}
+
+.contact-form-box label {
+  font-weight: 600;
+  margin-top: 10px;
+  display: block;
+}
+
+.contact-form-box input,
+.contact-form-box textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-family: inherit;
+}
+
+/* Social Cards */
+.social-heading {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.social-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.social-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  text-align: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.social-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+.social-card img {
+  width: 55px;
+  height: 55px;
+  margin-bottom: 10px;
+}
+
+
+
+/* --------------------
+   Projects Section
+-------------------- */
+
+.projects-content {
+  max-width: 900px;
+  margin: 50px auto;
+  background: #fffbea;
+  padding: 40px 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.projects-heading {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 35px;
+}
+
+.project-card {
+  background: white;
+  border-left: 6px solid #FFD700;
+  padding: 25px 25px;
+  margin-bottom: 30px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+.project-card h2 {
+  font-size: 1.7rem;
+  margin-bottom: 12px;
+  color: #000;
+}
+
+.project-card p {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  margin-bottom: 12px;
+  text-align: justify;
+}
+
+.project-card ul {
+  list-style-type: square;
+  padding-left: 22px;
+}
+
+.project-card ul li {
+  font-size: 1rem;
+  margin-bottom: 6px;
+}
+
+
+
+/* --------------------
+   Global Settings
+-------------------- */
+:root {
+  --primary-color: #FFD700; /* Bright yellow */
+  --accent-color: #FFC300;  /* Hover yellow */
+  --bg-color: #FFFFFF;      /* White */
+  --text-color: #000000;    /* Black */
+  --light-bg: #f8f8f8;
+  --font-family: 'Poppins', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+/* --------------------
+   Navbar Styles
+-------------------- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--text-color);
+  padding: 15px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.logo a {
+  color: var(--primary-color);
+  font-size: 1.7rem;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: var(--bg-color);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s, border-bottom 0.3s;
+}
+
+.nav-links a:hover {
+  color: var(--accent-color);
+  border-bottom: 2px solid var(--accent-color);
+}
+
+/* --------------------
+   Hero Section (Yellow Background)
+-------------------- */
+.hero {
+  background: linear-gradient(90deg, #FFD700 0%, #FFFACD 100%);
+  padding: 25px 20px;
+  width: 100%;
+  border-bottom: 5px solid var(--text-color);
+}
+
+.hero-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 35px;
+  flex-wrap: wrap;
+  text-align: left;
+}
+
+.profile-img {
+  width: 250px;
+  height: auto;
+  border: 4px solid var(--text-color);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+}
+
+.hero-text h2 {
+  font-size: 2rem;
+  color: var(--text-color);
+  margin-bottom: 10px;
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+  color: var(--text-color);
+  font-weight: 500;
+  font-style: italic;
+}
+
+/* --------------------
+   Intro Section
+-------------------- */
+.intro {
+  padding: 40px 20px;
+  text-align: center;
+  background-color: var(--light-bg);
+  border-left: 5px solid var(--primary-color);
+  border-right: 5px solid var(--primary-color);
+  border-radius: 10px;
+  margin: 30px auto;
+  max-width: 1000px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.intro h1 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.intro p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  line-height: 1.8;
+}
+
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  background-color: var(--text-color);
+  color: var(--primary-color);
+  padding: 10px 25px;
+  font-weight: 500;
+  border-radius: 5px;
+  transition: background-color 0.3s, color 0.3s, transform 0.2s;
+  margin: 5px;
+}
+
+.btn:hover {
+  background-color: var(--accent-color);
+  color: var(--text-color);
+  border: 1px solid var(--text-color);
+  transform: translateY(-2px);
+}
+
+/* --------------------
+   Gallery Section
+-------------------- */
+.gallery {
+  padding: 50px 20px;
+  text-align: center;
+  background-color: #f9f9f9;
+  border-top: 5px solid var(--primary-color);
+  border-bottom: 5px solid var(--primary-color);
+}
+
+.gallery h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+/* ------- Updated Bigger Gallery Layout ------- */
+
+/* ------- Updated Larger Gallery (3 per row) ------- */
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* Always 3 per row */
+  gap: 30px;
+  justify-items: center;
+  margin-top: 30px;
+}
+
+/* Tablet – 2 per row */
+@media (max-width: 900px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile – 1 per row */
+@media (max-width: 550px) {
+  .gallery-grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 380px;              /* Bigger photo height */
+  object-fit: contain;        /* No cropping */
+  background: #fff;
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-item img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 22px rgba(0,0,0,0.25);
+}
+
+
+
+/* --------------------
+   About Me Section
+-------------------- */
+.about-content {
+  padding: 50px 20px;
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+  background: #fffbea;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.about-intro h1 {
+  font-size: 2.5rem;
+  margin-bottom: 25px;
+}
+
+.about-intro p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 25px;
+  text-align: justify;
+}
+
+.hobbies h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.hobbies ul {
+  list-style-type: square;
+  padding-left: 20px;
+  display: inline-block;
+  text-align: left;
+}
+
+.hobbies ul li {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+
+/* --------------------
+   Achievements Section (Yellow Box Clean)
+-------------------- */
+.achievements-content {
+  padding: 50px 20px;
+  max-width: 900px;
+  margin: 50px auto;
+  text-align: center;
+  background: #fffbea;      /* pale yellow box */
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.achievements-intro h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.achievements-intro p {
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+}
+
+.achievements-content h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #000;               /* Changed from yellow → black */
+  text-align: left;
+}
+
+.achievements-content ul {
+  list-style-type: square;
+  padding-left: 25px;
+  margin-bottom: 40px;
+  text-align: left;
+}
+
+.achievements-content ul li {
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+
+/* --------------------
+   Education Section (Updated like About)
+-------------------- */
+.education-content {
+  padding: 50px 20px;
+  max-width: 1000px;
+  margin: auto;
+  text-align: center;
+  background-color: #fffbea; /* light yellow background */
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.education-intro h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.education-intro p {
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+  line-height: 1.8;
+  text-align: center;
+}
+
+
+/* Table Styles */
+.education-table table,
+.timetable-section table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 50px;
+}
+
+.education-table th,
+.education-table td,
+.timetable-section th,
+.timetable-section td {
+  border: 1px solid #000;
+  padding: 12px 15px;
+  text-align: center;
+}
+
+.education-table th {
+  background-color: var(--primary-color);
+  color: var(--text-color);
+  font-size: 1.1rem;
+}
+
+.education-table tbody tr:nth-child(even),
+.timetable-section tbody tr:nth-child(even) {
+  background-color: #fef9e7;
+}
+
+.section-header td {
+  background-color: var(--text-color);
+  color: var(--primary-color);
+  font-weight: 600;
+  text-align: center;
+  font-size: 1.2rem;
+}
+
+/* --------------------
+   Timetable Container (Yellow Box Clean)
+-------------------- */
+.timetable-content {
+  padding: 50px 20px;
+  max-width: 1100px;
+  margin: 50px auto;
+  background: #fffbea;        /* pale yellow */
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+
+/* --------------------
+   Timetable Intro
+-------------------- */
+.timetable-intro {
+  max-width: 900px;
+  margin: 20px auto 30px auto;
+  text-align: center;
+}
+
+.timetable-intro h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.timetable-intro p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+
+/* --------------------
+   Timetable Table
+-------------------- */
+.timetable-section {
+  max-width: 1100px;
+  margin: auto;
+  overflow-x: auto; /* For smaller screens */
+}
+
+.timetable-section table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 1000px;
+  text-align: center;
+}
+
+.timetable-section th,
+.timetable-section td {
+  border: 1px solid #000;
+  padding: 10px;
+}
+
+/* Yellow Header Row */
+.timetable-section th {
+  background-color: #FFD700;
+  color: #000;
+  font-weight: 600;
+}
+
+/* Alternate Row Shading */
+.timetable-section tbody tr:nth-child(even) td {
+  background-color: #f9f9f9;
+}
+
+/* Highlight Blocks */
+.highlight-yellow {
+  background-color: #FFD700;
+}
+
+.highlight-aqua {
+  background-color: #00FFFF;
+}
+
+/* Footer Row */
+.timetable-section tfoot td {
+  background-color: #000;
+  color: #FFD700;
+  font-weight: 600;
+  padding: 12px;
+}
+
+
+
+/* --------------------
+   Fun / Humorous Facts
+-------------------- */
+.fun-facts {
+  max-width: 800px;
+  margin: 30px auto 50px auto;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  text-align: center;
+  font-style: italic;
+  color: #444;
+  background: #fff3b0;
+  padding: 15px 20px;
+  border-left: 5px solid var(--primary-color);
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+/* --------------------
+   Footer
+-------------------- */
+footer {
+  text-align: center;
+  background-color: var(--text-color);
+  color: var(--bg-color);
+  padding: 15px 0;
+  font-size: 0.9rem;
+  margin-top: 60px;
+  letter-spacing: 0.5px;
+}
+
+/* --------------------
+   Responsive tweaks
+-------------------- */
+@media screen and (max-width: 900px) {
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .profile-img {
+    width: 220px;
+  }
+
+  .intro, .about-content, .gallery, .education-content, .achievements-content, .timetable-section {
+    padding: 30px 15px;
+  }
+
+  .gallery-grid {
+    gap: 15px;
+  }
+
+  .education-table th,
+  .education-table td,
+  .timetable-section th,
+  .timetable-section td {
+    font-size: 0.85rem;
+    padding: 8px 10px;
+  }
+}
